@@ -56,6 +56,10 @@ header{border-bottom:1px solid var(--border);background:rgba(15,23,42,.92);posit
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
 .tag{font-size:.78rem;background:#0b1220;border:1px solid var(--border);color:var(--muted);padding:3px 9px;border-radius:999px}
 footer{border-top:1px solid var(--border);margin-top:40px;padding:20px 18px;text-align:center;color:var(--muted);font-size:.82rem}
+.ad-side{position:fixed;top:84px;width:160px;height:600px;z-index:20;display:none}
+#ad-left{left:12px}#ad-right{right:12px}
+@media(min-width:1240px){.ad-side{display:block}}
+#ad-cta-banner{margin:16px 0;text-align:center}
 </style>
 </head>
 <body>
@@ -72,6 +76,7 @@ footer{border-top:1px solid var(--border);margin-top:40px;padding:20px 18px;text
     <div style="color:var(--muted);font-size:.85rem">Published Nov 28, 2026 &middot; Was $45.06, now $28.39</div>
     <img class="article-img" src="../images/500w_portable_turkish_coffee_maker.jpg" alt="Easy Hot Drinks Anywhere: 500W Portable Turkish Coffee Maker">
     <div class="cta-row"><a class="btn btn-primary" href="https://s.click.aliexpress.com/e/_c3S8SOTX" target="_blank" rel="nofollow noopener sponsored">Check Latest Price &amp; Specs &rarr;</a><a class="btn btn-yt" href="https://youtu.be/tq9rzC_XYDU" target="_blank" rel="noopener">&#9654; Watch Video on YouTube</a></div>
+    <div id="ad-cta-banner"></div>
     
     <div class="box">
       <h2>Quick Overview</h2>
@@ -90,6 +95,9 @@ footer{border-top:1px solid var(--border);margin-top:40px;padding:20px 18px;text
     <p style="color:var(--muted);font-size:.78rem;margin-top:18px"><em>Disclosure: Some links on this page are affiliate links. We may earn a small commission at no extra cost to you.</em></p>
     <h2 style="margin-top:32px">More in Sengkuni Home &amp; DIY</h2><div class="grid"><a class="card" href="5_cup_stainless_steel_drip_coffee_maker.html"><img src="../images/5_cup_stainless_steel_drip_coffee_maker.jpg" alt="5-Cup Stainless Steel Drip Coffee Maker: Good Value at $35.29" loading="lazy"><div class="card-body"><div class="card-title">5-Cup Stainless Steel Drip Coffee Maker: Good Value at $35.29</div></div></a><a class="card" href="53qt_dual_zone_car_fridge_freezer.html"><img src="../images/53qt_dual_zone_car_fridge_freezer.jpg" alt="Looking for a Portable Fridge Freezer? Check Out This 53QT Dual-Zone Model" loading="lazy"><div class="card-body"><div class="card-title">Looking for a Portable Fridge Freezer? Check Out This 53QT Dual-Zone Model</div></div></a><a class="card" href="500_lb_steel_garden_utility_cart.html"><img src="../images/500_lb_steel_garden_utility_cart.jpg" alt="500 lb Steel Garden Utility Cart — Design, Build &amp; Key Features" loading="lazy"><div class="card-body"><div class="card-title">500 lb Steel Garden Utility Cart — Design, Build &amp; Key Features</div></div></a></div>
   </main>
+  <div id="ad-left" class="ad-side"></div>
+  <div id="ad-right" class="ad-side"></div>
   <footer>&copy; 2026 Sengkuni Home &amp; DIY &middot; <a href="../about.html">About</a> &middot; <a href="../privacy.html">Privacy Policy</a> &middot; <a href="../feed.xml">RSS Feed</a></footer>
+  <script src="../ads.js" defer></script>
 </body>
 </html>
