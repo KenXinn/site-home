@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://home.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-18T02:22:53+00:00</lastmod>
+    <lastmod>2026-12-18T14:23:00+00:00</lastmod>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-18T02:22:53+00:00</lastmod>
+    <lastmod>2026-12-18T14:23:00+00:00</lastmod>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-18T02:22:53+00:00</lastmod>
+    <lastmod>2026-12-18T14:23:00+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://home.sengkunidev.web.id/p/battery_pn_6487180_for_servo_i_servo_s_new.html</loc>
+    <lastmod>2026-12-18T08:51:52+00:00</lastmod>
+    <image:image>
+      <image:loc>https://home.sengkunidev.web.id/images/battery_pn_6487180_for_servo_i_servo_s_new.jpg</image:loc>
+      <image:title>Servo-I Servo-s Original Battery Review: What $165.59 Gets You</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://home.sengkunidev.web.id/p/lfine_laser_level_2_lines_cross_green_level.html</loc>
+    <lastmod>2026-12-18T07:00:10+00:00</lastmod>
+    <image:image>
+      <image:loc>https://home.sengkunidev.web.id/images/lfine_laser_level_2_lines_cross_green_level.jpg</image:loc>
+      <image:title>Looking for a Green Laser Level? Check Out This Lfine Cross-Line Tool</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/p/yozhixu_very_fast_q19_smart_tv_box_android.html</loc>
@@ -91,6 +107,14 @@
     <image:image>
       <image:loc>https://home.sengkunidev.web.id/images/smart_automatic_curtain_opener_remote_control.jpg</image:loc>
       <image:title>Make Curtains Easier: Smart Automatic Curtain Opener With Remote Control</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://home.sengkunidev.web.id/p/cordless_electric_leaf_blower_handheld_portable.html</loc>
+    <lastmod>2026-12-18T02:53:49+00:00</lastmod>
+    <image:image>
+      <image:loc>https://home.sengkunidev.web.id/images/cordless_electric_leaf_blower_handheld_portable.jpg</image:loc>
+      <image:title>Cordless Electric Leaf Blower — Is It Actually Worth It?</image:title>
     </image:image>
   </url>
   <url>
