@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://home.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-19T02:23:02+00:00</lastmod>
+    <lastmod>2026-12-19T14:24:38+00:00</lastmod>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-19T02:23:02+00:00</lastmod>
+    <lastmod>2026-12-19T14:24:38+00:00</lastmod>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-19T02:23:02+00:00</lastmod>
+    <lastmod>2026-12-19T14:24:38+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://home.sengkunidev.web.id/p/espresso_coffee_maker_with_milk_frother.html</loc>
+    <lastmod>2026-12-19T12:55:44+00:00</lastmod>
+    <image:image>
+      <image:loc>https://home.sengkunidev.web.id/images/espresso_coffee_maker_with_milk_frother.jpg</image:loc>
+      <image:title>Looking for an Espresso Coffee Maker? Check Out This Compact Model</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://home.sengkunidev.web.id/p/li_ning_men_s_feidian_5_racing_shoes.html</loc>
+    <lastmod>2026-12-19T09:00:40+00:00</lastmod>
+    <image:image>
+      <image:loc>https://home.sengkunidev.web.id/images/li_ning_men_s_feidian_5_racing_shoes.jpg</image:loc>
+      <image:title>Looking for Racing Shoes? Check Out Li-Ning FEIDIAN 5</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/p/battery_pn_6487180_for_servo_i_servo_s_new.html</loc>
@@ -123,6 +139,22 @@
     <image:image>
       <image:loc>https://home.sengkunidev.web.id/images/diy_spot_welder_handheld_portable_mini_spot.jpg</image:loc>
       <image:title>DIY Spot Welder Handheld Portable Mini Spot Welding — Is It Actually Worth It?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://home.sengkunidev.web.id/p/smart_tv_box_android_16_8gb_128gb_q1.html</loc>
+    <lastmod>2026-12-19T07:05:42+00:00</lastmod>
+    <image:image>
+      <image:loc>https://home.sengkunidev.web.id/images/smart_tv_box_android_16_8gb_128gb_q1.jpg</image:loc>
+      <image:title>Looking for an Android TV Box? Check Out This Q1 8GB 128GB Model</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://home.sengkunidev.web.id/p/lokmat_appllp_5_max_android_watch_phone_square.html</loc>
+    <lastmod>2026-12-19T07:00:50+00:00</lastmod>
+    <image:image>
+      <image:loc>https://home.sengkunidev.web.id/images/lokmat_appllp_5_max_android_watch_phone_square.jpg</image:loc>
+      <image:title>LOKMAT APPLLP 5 MAX Android Watch Phone Buyer&#x27;s Guide</image:title>
     </image:image>
   </url>
   <url>
