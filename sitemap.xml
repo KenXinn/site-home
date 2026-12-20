@@ -3,15 +3,23 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://home.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-20T02:22:59+00:00</lastmod>
+    <lastmod>2026-12-20T14:22:58+00:00</lastmod>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-20T02:22:59+00:00</lastmod>
+    <lastmod>2026-12-20T14:22:58+00:00</lastmod>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-20T02:22:59+00:00</lastmod>
+    <lastmod>2026-12-20T14:22:58+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://home.sengkunidev.web.id/p/women_running_shoes_breathable_casual_shoes.html</loc>
+    <lastmod>2026-12-20T07:10:00+00:00</lastmod>
+    <image:image>
+      <image:loc>https://home.sengkunidev.web.id/images/women_running_shoes_breathable_casual_shoes.jpg</image:loc>
+      <image:title>Looking for Women&#x27;s Running Shoes? Compare These Breathable Casual Trainers</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/p/automatic_mini_grind_drip_coffee_maker.html</loc>
@@ -27,6 +35,14 @@
     <image:image>
       <image:loc>https://home.sengkunidev.web.id/images/2026_men_s_and_women_s_toe_shoes_multifunctional.jpg</image:loc>
       <image:title>Toe Shoes for Men and Women Review: Soft Split-Toe Style at $15.65</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://home.sengkunidev.web.id/p/ardently_silhouete_frameset_all_terrain_frame.html</loc>
+    <lastmod>2026-12-19T16:51:17+00:00</lastmod>
+    <image:image>
+      <image:loc>https://home.sengkunidev.web.id/images/ardently_silhouete_frameset_all_terrain_frame.jpg</image:loc>
+      <image:title>Ardentely Silhouette 700C Fixed Frameset Review: Strong Value at $319.49</image:title>
     </image:image>
   </url>
   <url>
@@ -155,14 +171,6 @@
     <image:image>
       <image:loc>https://home.sengkunidev.web.id/images/diy_spot_welder_handheld_portable_mini_spot.jpg</image:loc>
       <image:title>DIY Spot Welder Handheld Portable Mini Spot Welding — Is It Actually Worth It?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://home.sengkunidev.web.id/p/ardently_silhouete_frameset_all_terrain_frame.html</loc>
-    <lastmod>2026-12-19T16:51:17+00:00</lastmod>
-    <image:image>
-      <image:loc>https://home.sengkunidev.web.id/images/ardently_silhouete_frameset_all_terrain_frame.jpg</image:loc>
-      <image:title>Ardentely Silhouette 700C Fixed Frameset Review: Strong Value at $319.49</image:title>
     </image:image>
   </url>
   <url>
