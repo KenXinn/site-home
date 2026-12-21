@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://home.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-20T14:22:58+00:00</lastmod>
+    <lastmod>2026-12-21T02:23:05+00:00</lastmod>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-20T14:22:58+00:00</lastmod>
+    <lastmod>2026-12-21T02:23:05+00:00</lastmod>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-20T14:22:58+00:00</lastmod>
+    <lastmod>2026-12-21T02:23:05+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://home.sengkunidev.web.id/p/sihao_handheld_upholstery_wet_cleaner.html</loc>
+    <lastmod>2026-12-21T01:06:47+00:00</lastmod>
+    <image:image>
+      <image:loc>https://home.sengkunidev.web.id/images/sihao_handheld_upholstery_wet_cleaner.jpg</image:loc>
+      <image:title>SIHAO Handheld Upholstery Wet Cleaner — Design and Features Explained</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://home.sengkunidev.web.id/p/new_2_stroke_engine_motor_with_carburetor_air_shorts.html</loc>
+    <lastmod>2026-12-20T23:03:26+00:00</lastmod>
+    <image:image>
+      <image:loc>https://home.sengkunidev.web.id/images/new_2_stroke_engine_motor_with_carburetor_air_shorts.jpg</image:loc>
+      <image:title>Two-Stroke Engine Motor with Carburetor Air — Design &amp; Fit Breakdown #Shorts</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/p/women_running_shoes_breathable_casual_shoes.html</loc>
@@ -171,6 +187,14 @@
     <image:image>
       <image:loc>https://home.sengkunidev.web.id/images/diy_spot_welder_handheld_portable_mini_spot.jpg</image:loc>
       <image:title>DIY Spot Welder Handheld Portable Mini Spot Welding — Is It Actually Worth It?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://home.sengkunidev.web.id/p/aixz_aim250_mig_welder_5_in_1_semi_automatic_shorts.html</loc>
+    <lastmod>2026-12-20T14:50:36+00:00</lastmod>
+    <image:image>
+      <image:loc>https://home.sengkunidev.web.id/images/aixz_aim250_mig_welder_5_in_1_semi_automatic_shorts.jpg</image:loc>
+      <image:title>AIXZ AIM250 MIG Welder 5 in 1 — Is It Actually Worth It? #Shorts</image:title>
     </image:image>
   </url>
   <url>
