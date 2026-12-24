@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://home.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-24T02:22:58+00:00</lastmod>
+    <lastmod>2026-12-24T14:22:51+00:00</lastmod>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-24T02:22:58+00:00</lastmod>
+    <lastmod>2026-12-24T14:22:51+00:00</lastmod>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-24T02:22:58+00:00</lastmod>
+    <lastmod>2026-12-24T14:22:51+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://home.sengkunidev.web.id/p/48v15ah_lithium_battery_adult_electric_moped.html</loc>
+    <lastmod>2026-12-24T08:48:19+00:00</lastmod>
+    <image:image>
+      <image:loc>https://home.sengkunidev.web.id/images/48v15ah_lithium_battery_adult_electric_moped.jpg</image:loc>
+      <image:title>48V Electric Moped Review — Design, Battery &amp; Key Features</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://home.sengkunidev.web.id/p/f1_offline_smart_voice_translator.html</loc>
+    <lastmod>2026-12-24T06:58:22+00:00</lastmod>
+    <image:image>
+      <image:loc>https://home.sengkunidev.web.id/images/f1_offline_smart_voice_translator.jpg</image:loc>
+      <image:title>F1 Offline Smart Voice Translator Review: 126 Languages for $37.49</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/p/manual_rotary_vegetable_grater_slicer_with.html</loc>
