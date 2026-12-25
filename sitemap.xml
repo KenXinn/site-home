@@ -3,15 +3,23 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://home.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-24T14:22:51+00:00</lastmod>
+    <lastmod>2026-12-25T02:22:55+00:00</lastmod>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-24T14:22:51+00:00</lastmod>
+    <lastmod>2026-12-25T02:22:55+00:00</lastmod>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-24T14:22:51+00:00</lastmod>
+    <lastmod>2026-12-25T02:22:55+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://home.sengkunidev.web.id/p/studiofinix_ultra_slim_wall_mount_speakers_shorts.html</loc>
+    <lastmod>2026-12-24T19:11:24+00:00</lastmod>
+    <image:image>
+      <image:loc>https://home.sengkunidev.web.id/images/studiofinix_ultra_slim_wall_mount_speakers_shorts.jpg</image:loc>
+      <image:title>Looking for Wall Mount Speakers? Check Out These Ultra-Slim Speakers #Shorts</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/p/48v15ah_lithium_battery_adult_electric_moped.html</loc>
@@ -43,6 +51,14 @@
     <image:image>
       <image:loc>https://home.sengkunidev.web.id/images/foldable_touchscreen_shoe_dryer.jpg</image:loc>
       <image:title>Foldable Touchscreen Shoe Dryer Buyer&#x27;s Guide and Overview</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://home.sengkunidev.web.id/p/35k_high_power_1200w_ultrasonic_welding_machine_shorts.html</loc>
+    <lastmod>2026-12-23T16:47:45+00:00</lastmod>
+    <image:image>
+      <image:loc>https://home.sengkunidev.web.id/images/35k_high_power_1200w_ultrasonic_welding_machine_shorts.jpg</image:loc>
+      <image:title>1200W Ultrasonic Welding Machine — Design, Build &amp; Key Features #Shorts</image:title>
     </image:image>
   </url>
   <url>
@@ -299,14 +315,6 @@
     <image:image>
       <image:loc>https://home.sengkunidev.web.id/images/diy_spot_welder_handheld_portable_mini_spot.jpg</image:loc>
       <image:title>DIY Spot Welder Handheld Portable Mini Spot Welding — Is It Actually Worth It?</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://home.sengkunidev.web.id/p/35k_high_power_1200w_ultrasonic_welding_machine_shorts.html</loc>
-    <lastmod>2026-12-23T16:47:45+00:00</lastmod>
-    <image:image>
-      <image:loc>https://home.sengkunidev.web.id/images/35k_high_power_1200w_ultrasonic_welding_machine_shorts.jpg</image:loc>
-      <image:title>1200W Ultrasonic Welding Machine — Design, Build &amp; Key Features #Shorts</image:title>
     </image:image>
   </url>
   <url>
