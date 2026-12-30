@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
     <title>Sengkuni Home &amp; DIY</title>
     <link>https://home.sengkunidev.web.id/</link>
+    <atom:link href="https://home.sengkunidev.web.id/feed.xml" rel="self" type="application/rss+xml" />
     <description>Concise guides and micro-reviews for kitchen appliances, home upgrades, tools, and everyday essentials.</description>
     <language>en-us</language>
     <lastBuildDate>Wed, 30 Dec 2026 16:31:56 GMT</lastBuildDate>
