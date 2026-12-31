@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://home.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-30T18:34:00+00:00</lastmod>
+    <lastmod>2026-12-31T02:23:02+00:00</lastmod>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-30T18:34:00+00:00</lastmod>
+    <lastmod>2026-12-31T02:23:02+00:00</lastmod>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-30T18:34:00+00:00</lastmod>
+    <lastmod>2026-12-31T02:23:02+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://home.sengkunidev.web.id/p/portable_ai_translator_for_138_languages.html</loc>
+    <lastmod>2026-12-31T01:13:26+00:00</lastmod>
+    <image:image>
+      <image:loc>https://home.sengkunidev.web.id/images/portable_ai_translator_for_138_languages.jpg</image:loc>
+      <image:title>Portable AI Translator Review: 138 Languages at a Lower Price</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://home.sengkunidev.web.id/p/homcom_mini_fridge_with_freezer.html</loc>
+    <lastmod>2026-12-30T23:05:20+00:00</lastmod>
+    <image:image>
+      <image:loc>https://home.sengkunidev.web.id/images/homcom_mini_fridge_with_freezer.jpg</image:loc>
+      <image:title>HOMCOM Mini Fridge with Freezer: Buyer&#x27;s Guide and Overview</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/p/docreate_portable_handheld_spot_welder_for_18650.html</loc>
