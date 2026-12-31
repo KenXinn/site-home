@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://home.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-31T02:23:02+00:00</lastmod>
+    <lastmod>2026-12-31T14:23:02+00:00</lastmod>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-31T02:23:02+00:00</lastmod>
+    <lastmod>2026-12-31T14:23:02+00:00</lastmod>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-31T02:23:02+00:00</lastmod>
+    <lastmod>2026-12-31T14:23:02+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://home.sengkunidev.web.id/p/12_inch_supermoto_spoke_wheel_set.html</loc>
+    <lastmod>2026-12-31T12:46:09+00:00</lastmod>
+    <image:image>
+      <image:loc>https://home.sengkunidev.web.id/images/12_inch_supermoto_spoke_wheel_set.jpg</image:loc>
+      <image:title>Upgrade Your Ride with a 12-Inch Supermoto Spoke Wheel Set</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://home.sengkunidev.web.id/p/uwhise_rotary_cheese_grater_3_interchangeable.html</loc>
+    <lastmod>2026-12-31T05:20:50+00:00</lastmod>
+    <image:image>
+      <image:loc>https://home.sengkunidev.web.id/images/uwhise_rotary_cheese_grater_3_interchangeable.jpg</image:loc>
+      <image:title>Uwhise Rotary Cheese Grater — Design, Drums and Buying Tips</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/p/portable_ai_translator_for_138_languages.html</loc>
