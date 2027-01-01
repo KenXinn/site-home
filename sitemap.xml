@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://home.sengkunidev.web.id/</loc>
-    <lastmod>2027-01-01T02:22:59+00:00</lastmod>
+    <lastmod>2027-01-01T14:23:33+00:00</lastmod>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/about.html</loc>
-    <lastmod>2027-01-01T02:22:59+00:00</lastmod>
+    <lastmod>2027-01-01T14:23:33+00:00</lastmod>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2027-01-01T02:22:59+00:00</lastmod>
+    <lastmod>2027-01-01T14:23:33+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://home.sengkunidev.web.id/p/1_4pcs_plastic_oil_sprayer_bottle_300ml_500ml_oil_shorts.html</loc>
+    <lastmod>2027-01-01T12:46:57+00:00</lastmod>
+    <image:image>
+      <image:loc>https://home.sengkunidev.web.id/images/1_4pcs_plastic_oil_sprayer_bottle_300ml_500ml_oil_shorts.jpg</image:loc>
+      <image:title>Plastic Oil Sprayer Bottle 300ml/500ml — Is It Actually Worth It? #Shorts</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://home.sengkunidev.web.id/p/original_genuine_pokemon_trading_ptcg_cards.html</loc>
+    <lastmod>2027-01-01T09:13:48+00:00</lastmod>
+    <image:image>
+      <image:loc>https://home.sengkunidev.web.id/images/original_genuine_pokemon_trading_ptcg_cards.jpg</image:loc>
+      <image:title>Original Pokémon TCG Cards — Design, Contents and Buying Advice</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/p/surron_ultra_bee_side_luggage_rack.html</loc>
