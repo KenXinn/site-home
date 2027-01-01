@@ -3,15 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://home.sengkunidev.web.id/</loc>
-    <lastmod>2026-12-31T14:23:02+00:00</lastmod>
+    <lastmod>2027-01-01T02:22:59+00:00</lastmod>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/about.html</loc>
-    <lastmod>2026-12-31T14:23:02+00:00</lastmod>
+    <lastmod>2027-01-01T02:22:59+00:00</lastmod>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/privacy.html</loc>
-    <lastmod>2026-12-31T14:23:02+00:00</lastmod>
+    <lastmod>2027-01-01T02:22:59+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://home.sengkunidev.web.id/p/surron_ultra_bee_side_luggage_rack.html</loc>
+    <lastmod>2026-12-31T23:18:55+00:00</lastmod>
+    <image:image>
+      <image:loc>https://home.sengkunidev.web.id/images/surron_ultra_bee_side_luggage_rack.jpg</image:loc>
+      <image:title>SurRon Ultra Bee Side Luggage Rack — Is It Actually Worth It?</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://home.sengkunidev.web.id/p/kitchen_oil_dispenser_bottle_olive_oil_dispenser_shorts.html</loc>
+    <lastmod>2026-12-31T21:07:51+00:00</lastmod>
+    <image:image>
+      <image:loc>https://home.sengkunidev.web.id/images/kitchen_oil_dispenser_bottle_olive_oil_dispenser_shorts.jpg</image:loc>
+      <image:title>Kitchen Oil Dispenser Bottle Olive Oil Spray — What You Should Know #Shorts</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://home.sengkunidev.web.id/p/12_inch_supermoto_spoke_wheel_set.html</loc>
